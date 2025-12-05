@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+
+# Data files
+*.txt
+data/
+*.csv
+
+# Results and visualizations
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+*.docx
+*.xlsx
+*.pdf
+*.pptx
+
